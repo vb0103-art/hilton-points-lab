@@ -1,0 +1,74 @@
+[
+  {
+    "country": "몰디브",
+    "hotel": "Waldorf Astoria Maldives",
+    "usd": 2850,
+    "points": 140000,
+    "krw": 4132500,
+    "value": 29.52,
+    "source": "https://besthiltonhotels.com/hilton-award-chart/",
+    "sourceUpdated": "2026-11-08",
+    "fxAssumption": 1450,
+    "status": "외부 시즌 대표값; 지정 주간 실측 아님"
+  },
+  {
+    "country": "미국",
+    "hotel": "Waldorf Astoria New York",
+    "usd": 1650,
+    "points": 140000,
+    "krw": 2392500,
+    "value": 17.09,
+    "source": "https://besthiltonhotels.com/hilton-award-chart/",
+    "sourceUpdated": "2026-11-08",
+    "fxAssumption": 1450,
+    "status": "외부 시즌 대표값; 지정 주간 실측 아님"
+  },
+  {
+    "country": "멕시코",
+    "hotel": "Waldorf Astoria Los Cabos",
+    "usd": 1300,
+    "points": 137500,
+    "krw": 1885000,
+    "value": 13.71,
+    "source": "https://besthiltonhotels.com/hilton-award-chart/",
+    "sourceUpdated": "2026-11-08",
+    "fxAssumption": 1450,
+    "status": "외부 시즌 대표값; 지정 주간 실측 아님"
+  },
+  {
+    "country": "미국",
+    "hotel": "Beach Village at The Del",
+    "usd": 1200,
+    "points": 140000,
+    "krw": 1740000,
+    "value": 12.43,
+    "source": "https://besthiltonhotels.com/hilton-award-chart/",
+    "sourceUpdated": "2026-11-08",
+    "fxAssumption": 1450,
+    "status": "외부 시즌 대표값; 지정 주간 실측 아님"
+  },
+  {
+    "country": "네덜란드",
+    "hotel": "Waldorf Astoria Amsterdam",
+    "usd": 950,
+    "points": 112500,
+    "krw": 1377500,
+    "value": 12.24,
+    "source": "https://besthiltonhotels.com/hilton-award-chart/",
+    "sourceUpdated": "2026-11-08",
+    "fxAssumption": 1450,
+    "status": "외부 시즌 대표값; 지정 주간 실측 아님"
+  },
+  {
+    "country": "카타르",
+    "hotel": "Katara Hills Doha",
+    "usd": 1050,
+    "points": 127500,
+    "krw": 1522500,
+    "value": 11.94,
+    "source": "https://besthiltonhotels.com/hilton-award-chart/",
+    "sourceUpdated": "2026-11-08",
+    "fxAssumption": 1450,
+    "status": "외부 시즌 대표값; 지정 주간 실측 아님"
+  }
+]
