@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "country": "일본",
+    "city": "도쿄",
+    "hotel": "Hilton Tokyo",
+    "date": "2027-01-04",
+    "checked": "2026-12-04",
+    "krw": null,
+    "points": null,
+    "reportedPoints": 85000,
+    "source": "https://staywithpoints.com/hotel/japan/hilton-tokyo",
+    "status": "이전 대화에서 보고된 외부 사이트 가격; 원본 및 스탠다드 여부 재검증 필요"
+  },
+  {
+    "country": "일본",
+    "city": "도쿄",
+    "hotel": "Hilton Tokyo",
+    "date": "2027-01-05",
+    "checked": "2026-12-04",
+    "krw": null,
+    "points": null,
+    "reportedPoints": 76000,
+    "source": "https://staywithpoints.com/hotel/japan/hilton-tokyo",
+    "status": "이전 대화에서 보고된 외부 사이트 가격; 원본 및 스탠다드 여부 재검증 필요"
+  },
+  {
+    "country": "일본",
+    "city": "도쿄",
+    "hotel": "Hilton Tokyo",
+    "date": "2027-01-06",
+    "checked": "2026-12-04",
+    "krw": null,
+    "points": null,
+    "reportedPoints": 76000,
+    "source": "https://staywithpoints.com/hotel/japan/hilton-tokyo",
+    "status": "이전 대화에서 보고된 외부 사이트 가격; 원본 및 스탠다드 여부 재검증 필요"
+  },
+  {
+    "country": "일본",
+    "city": "도쿄",
+    "hotel": "Hilton Tokyo",
+    "date": "2027-01-07",
+    "checked": "2026-12-04",
+    "krw": null,
+    "points": null,
+    "reportedPoints": 85000,
+    "source": "https://staywithpoints.com/hotel/japan/hilton-tokyo",
+    "status": "이전 대화에서 보고된 외부 사이트 가격; 원본 및 스탠다드 여부 재검증 필요"
+  },
+  {
+    "country": "일본",
+    "city": "도쿄",
+    "hotel": "Hilton Tokyo",
+    "date": "2027-01-08",
+    "checked": "2026-12-04",
+    "krw": null,
+    "points": null,
+    "reportedPoints": 85000,
+    "source": "https://staywithpoints.com/hotel/japan/hilton-tokyo",
+    "status": "이전 대화에서 보고된 외부 사이트 가격; 원본 및 스탠다드 여부 재검증 필요"
+  },
+  {
+    "country": "일본",
+    "city": "도쿄",
+    "hotel": "Hilton Tokyo",
+    "date": "2027-01-09",
+    "checked": "2026-12-04",
+    "krw": null,
+    "points": null,
+    "reportedPoints": 85000,
+    "source": "https://staywithpoints.com/hotel/japan/hilton-tokyo",
+    "status": "이전 대화에서 보고된 외부 사이트 가격; 원본 및 스탠다드 여부 재검증 필요"
+  },
+  {
+    "country": "일본",
+    "city": "도쿄",
+    "hotel": "Hilton Tokyo",
+    "date": "2027-01-10",
+    "checked": "2026-12-04",
+    "krw": null,
+    "points": null,
+    "reportedPoints": 85000,
+    "source": "https://staywithpoints.com/hotel/japan/hilton-tokyo",
+    "status": "이전 대화에서 보고된 외부 사이트 가격; 원본 및 스탠다드 여부 재검증 필요"
+  }
+]
