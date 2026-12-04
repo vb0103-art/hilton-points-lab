@@ -323,5 +323,985 @@
     "checked": "2026-12-04",
     "source": "https://www.hilton.com/en/locations/japan/kyoto/",
     "rateType": "공식 사이트 향후 30일 최저 표시가, 숙박일 미확인"
+  },
+  {
+    "country": "태국",
+    "city": "방콕",
+    "hotel": "Conrad Bangkok",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "태국",
+    "city": "방콕",
+    "hotel": "Waldorf Astoria Bangkok",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "태국",
+    "city": "방콕",
+    "hotel": "Millennium Hilton Bangkok",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "태국",
+    "city": "방콕",
+    "hotel": "Hilton Sukhumvit Bangkok",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "태국",
+    "city": "방콕",
+    "hotel": "DoubleTree by Hilton Sukhumvit Bangkok",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "태국",
+    "city": "푸켓",
+    "hotel": "Hilton Garden Inn Phuket Bang Tao",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "태국",
+    "city": "푸켓",
+    "hotel": "DoubleTree by Hilton Phuket Banthai Resort",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "태국",
+    "city": "파타야",
+    "hotel": "Hilton Pattaya",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "hotel": "Hilton Singapore Orchard",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "hotel": "Conrad Singapore Marina Bay",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "hotel": "Conrad Singapore Orchard",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "hotel": "Hilton Garden Inn Singapore Serangoon",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "말레이시아",
+    "city": "쿠알라룸푸르",
+    "hotel": "Hilton Kuala Lumpur",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "말레이시아",
+    "city": "쿠알라룸푸르",
+    "hotel": "DoubleTree by Hilton Kuala Lumpur",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "말레이시아",
+    "city": "쿠알라룸푸르",
+    "hotel": "Conrad Kuala Lumpur",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "말레이시아",
+    "city": "페낭",
+    "hotel": "DoubleTree Resort by Hilton Penang",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "인도네시아",
+    "city": "발리",
+    "hotel": "Conrad Bali",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "인도네시아",
+    "city": "발리",
+    "hotel": "Hilton Bali Resort",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "인도네시아",
+    "city": "발리",
+    "hotel": "Umana Bali, LXR Hotels & Resorts",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "인도네시아",
+    "city": "발리",
+    "hotel": "Hilton Garden Inn Bali Ngurah Rai Airport",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "베트남",
+    "city": "다낭",
+    "hotel": "Hilton Da Nang",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "베트남",
+    "city": "푸꾸옥",
+    "hotel": "La Festa Phu Quoc, Curio Collection by Hilton",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "베트남",
+    "city": "호치민",
+    "hotel": "Hilton Saigon",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "필리핀",
+    "city": "마닐라",
+    "hotel": "Conrad Manila",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "필리핀",
+    "city": "마닐라",
+    "hotel": "Hilton Manila",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "필리핀",
+    "city": "세부",
+    "hotel": "DoubleTree by Hilton Cebu",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "영국",
+    "city": "런던",
+    "hotel": "Hilton London Bankside",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "영국",
+    "city": "런던",
+    "hotel": "London Hilton on Park Lane",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "영국",
+    "city": "런던",
+    "hotel": "Conrad London St. James",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "영국",
+    "city": "런던",
+    "hotel": "The Biltmore Mayfair",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "영국",
+    "city": "런던",
+    "hotel": "DoubleTree by Hilton London - Tower of London",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "프랑스",
+    "city": "파리",
+    "hotel": "Hilton Paris Opera",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "프랑스",
+    "city": "파리",
+    "hotel": "Canopy by Hilton Paris Trocadero",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "프랑스",
+    "city": "파리",
+    "hotel": "Waldorf Astoria Versailles - Trianon Palace",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "이탈리아",
+    "city": "로마",
+    "hotel": "Rome Cavalieri, A Waldorf Astoria Hotel",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "이탈리아",
+    "city": "로마",
+    "hotel": "DoubleTree by Hilton Rome Monti",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "이탈리아",
+    "city": "코모",
+    "hotel": "Hilton Lake Como",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "이탈리아",
+    "city": "베네치아",
+    "hotel": "Hilton Molino Stucky Venice",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "스페인",
+    "city": "바르셀로나",
+    "hotel": "Hilton Diagonal Mar Barcelona",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "스페인",
+    "city": "바르셀로나",
+    "hotel": "Hilton Barcelona",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "스페인",
+    "city": "마드리드",
+    "hotel": "Hilton Madrid Airport",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "스페인",
+    "city": "마드리드",
+    "hotel": "DoubleTree by Hilton Madrid-Prado",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "네덜란드",
+    "city": "암스테르담",
+    "hotel": "Waldorf Astoria Amsterdam",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "네덜란드",
+    "city": "암스테르담",
+    "hotel": "Hilton Amsterdam",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "네덜란드",
+    "city": "암스테르담",
+    "hotel": "DoubleTree by Hilton Amsterdam Centraal Station",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "독일",
+    "city": "베를린",
+    "hotel": "Hilton Berlin",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "독일",
+    "city": "베를린",
+    "hotel": "Waldorf Astoria Berlin",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "오스트리아",
+    "city": "빈",
+    "hotel": "Hilton Vienna Park",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "오스트리아",
+    "city": "빈",
+    "hotel": "Hilton Vienna Plaza",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "오스트리아",
+    "city": "빈",
+    "hotel": "Hilton Vienna Waterfront",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "핀란드",
+    "city": "헬싱키",
+    "hotel": "Hilton Helsinki Strand",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "핀란드",
+    "city": "헬싱키",
+    "hotel": "Hilton Helsinki Kalastajatorppa",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "핀란드",
+    "city": "헬싱키",
+    "hotel": "Hilton Helsinki Airport",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "튀르키예",
+    "city": "이스탄불",
+    "hotel": "Conrad Istanbul Bosphorus",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "튀르키예",
+    "city": "이스탄불",
+    "hotel": "Hilton Istanbul Bosphorus",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "튀르키예",
+    "city": "이스탄불",
+    "hotel": "Hilton Istanbul Bomonti",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "튀르키예",
+    "city": "보드룸",
+    "hotel": "Susona Bodrum, LXR Hotels & Resorts",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "그리스",
+    "city": "크레타",
+    "hotel": "Domes Aulus Elounda, Curio Collection by Hilton",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "한국",
+    "city": "서울",
+    "hotel": "Conrad Seoul",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "한국",
+    "city": "서울",
+    "hotel": "Hilton Garden Inn Seoul Gangnam",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "한국",
+    "city": "성남",
+    "hotel": "DoubleTree by Hilton Seoul Pangyo",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "한국",
+    "city": "경주",
+    "hotel": "Hilton Gyeongju",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "몰디브",
+    "city": "몰디브",
+    "hotel": "Conrad Maldives Rangali Island",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "몰디브",
+    "city": "몰디브",
+    "hotel": "Waldorf Astoria Maldives Ithaafushi",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "몰디브",
+    "city": "몰디브",
+    "hotel": "Hilton Maldives Amingiri Resort & Spa",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "몰디브",
+    "city": "몰디브",
+    "hotel": "SAii Lagoon Maldives, Curio Collection by Hilton",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "미국",
+    "city": "뉴욕",
+    "hotel": "New York Hilton Midtown",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "미국",
+    "city": "뉴욕",
+    "hotel": "Conrad New York Downtown",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "미국",
+    "city": "뉴욕",
+    "hotel": "Waldorf Astoria New York",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "미국",
+    "city": "호놀룰루",
+    "hotel": "Hilton Hawaiian Village Waikiki Beach Resort",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "미국",
+    "city": "호놀룰루",
+    "hotel": "Hilton Waikiki Beach",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "미국",
+    "city": "라스베이거스",
+    "hotel": "Conrad Las Vegas at Resorts World",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "미국",
+    "city": "라스베이거스",
+    "hotel": "Las Vegas Hilton at Resorts World",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "미국",
+    "city": "라스베이거스",
+    "hotel": "Crockfords Las Vegas, LXR Hotels & Resorts",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "캐나다",
+    "city": "밴쿠버",
+    "hotel": "Hilton Vancouver Downtown",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "멕시코",
+    "city": "칸쿤",
+    "hotel": "Hilton Cancun, an All-Inclusive Resort",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "멕시코",
+    "city": "칸쿤",
+    "hotel": "Waldorf Astoria Cancun",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "브라질",
+    "city": "리우데자네이루",
+    "hotel": "Hilton Rio de Janeiro Copacabana",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "호주",
+    "city": "시드니",
+    "hotel": "Hilton Sydney",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "호주",
+    "city": "멜버른",
+    "hotel": "Hilton Melbourne Little Queen Street",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "뉴질랜드",
+    "city": "오클랜드",
+    "hotel": "Hilton Auckland",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "아랍에미리트",
+    "city": "두바이",
+    "hotel": "Waldorf Astoria Dubai Palm Jumeirah",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "아랍에미리트",
+    "city": "두바이",
+    "hotel": "Conrad Dubai",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "아랍에미리트",
+    "city": "두바이",
+    "hotel": "Hilton Dubai Jumeirah",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "카타르",
+    "city": "도하",
+    "hotel": "Hilton Doha",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "카타르",
+    "city": "도하",
+    "hotel": "Waldorf Astoria Doha West Bay",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "인도",
+    "city": "벵갈루루",
+    "hotel": "Conrad Bengaluru",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "인도",
+    "city": "벵갈루루",
+    "hotel": "Hilton Bangalore Embassy GolfLinks",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "중국",
+    "city": "상하이",
+    "hotel": "Waldorf Astoria Shanghai on the Bund",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "중국",
+    "city": "상하이",
+    "hotel": "Conrad Shanghai",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "홍콩",
+    "city": "홍콩",
+    "hotel": "Conrad Hong Kong",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "대만",
+    "city": "타이베이",
+    "hotel": "DoubleTree by Hilton Taipei Zhongshan",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "대만",
+    "city": "타이베이",
+    "hotel": "Hilton Taipei Sinban",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "이집트",
+    "city": "카이로",
+    "hotel": "Conrad Cairo",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "이집트",
+    "city": "카이로",
+    "hotel": "Hilton Cairo Nile Maadi",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "남아프리카공화국",
+    "city": "케이프타운",
+    "hotel": "DoubleTree by Hilton Cape Town - Upper Eastside",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "세이셸",
+    "city": "마헤",
+    "hotel": "Hilton Seychelles Northolme Resort & Spa",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
+  },
+  {
+    "country": "세이셸",
+    "city": "마헤",
+    "hotel": "Mango House Seychelles, LXR Hotels & Resorts",
+    "cash": null,
+    "points": null,
+    "value": null,
+    "samples": 0,
+    "status": "후보 호텔 — 운영 및 가격 미검증"
   }
 ]
