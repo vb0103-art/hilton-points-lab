@@ -1,1 +1,233 @@
-[]
+[
+  {
+    "title": "포인트 구매 최대 120% 보너스",
+    "start": "2026-12-02",
+    "end": "2026-12-31",
+    "benefit": "최대 120% 추가, 0.004545 USD/P",
+    "conditions": "계정별 대상 및 한도 상이; 3,000P 이상 구매 조건 보도; 공식 로그인 가격 미검증",
+    "registration": "계정 로그인 확인",
+    "booking": null,
+    "stay": null,
+    "strategy": "사용 예정 리워드 확보 후 구매; 카드 적립 및 실적 인정 미확인",
+    "checked": "2026-12-05",
+    "url": "https://onemileatatime.com/deals/buy-hilton-honors-points/",
+    "announced": null,
+    "discovered": "2026-12-05",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "change": "최초 수집"
+      }
+    ]
+  },
+  {
+    "title": "More Points to Play",
+    "start": "2026-10-15",
+    "end": "2026-12-31",
+    "benefit": "럭셔리·라이프스타일·리조트 등 3,000P, 기타 1,000P/숙박",
+    "conditions": "유상 및 리워드 숙박 대상이라는 외부 보도; 카드 숙박권 적용 미확인",
+    "registration": "사전 등록",
+    "booking": null,
+    "stay": "2026-10-15~2026-12-31",
+    "strategy": "짧은 숙박에 유리; 연속 숙박은 분리 인정 기대 금지",
+    "checked": "2026-12-05",
+    "url": "https://stories.hilton.com/releases/where-hilton-is-opening-and-renovating-this-season-2026-q4",
+    "announced": null,
+    "discovered": "2026-12-05",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "change": "최초 수집"
+      }
+    ]
+  },
+  {
+    "title": "아시아태평양 힐튼 세일",
+    "start": "2026-11-18",
+    "end": "2027-01-12",
+    "benefit": "회원 25%, 비회원 20% BAR 할인",
+    "conditions": "2박 이상, 7일 전 예약, 선결제 환불 불가; 일부 호텔 제외; 타 할인 중복 제한",
+    "registration": "회원 로그인",
+    "booking": "2026-11-18~2027-01-12",
+    "stay": "2026-11-25~2027-06-30",
+    "strategy": "일본·한국·괌 사전판매 11/11~17, 숙박 11/18부터; 카드 추가 적립 미확인",
+    "checked": "2026-12-05",
+    "url": "https://www.hilton.com/en/offers/the-hilton-sale-apac-2000001736/",
+    "announced": null,
+    "discovered": "2026-12-05",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "change": "최초 수집"
+      }
+    ]
+  },
+  {
+    "title": "유럽·중동·아프리카 힐튼 세일",
+    "start": "2026-11-11",
+    "end": "2027-01-26",
+    "benefit": "최대 20% 할인",
+    "conditions": "금·토·일 숙박, 호텔별 1~3일 전 예약 조건",
+    "registration": "회원 사전판매 조건 확인",
+    "booking": "2026-11-11~2027-01-26",
+    "stay": "2026-11-20~2027-04-11",
+    "strategy": "주말 현금가 비교; 카드 중복 미확인",
+    "checked": "2026-12-05",
+    "url": "https://www.hilton.com/en/offers/the-hilton-sale-emea-2000001738/",
+    "announced": null,
+    "discovered": "2026-12-05",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "change": "최초 수집"
+      }
+    ]
+  },
+  {
+    "title": "미국·캐나다 힐튼 세일",
+    "start": "2026-11-11",
+    "end": "2026-12-22",
+    "benefit": "회원 최대 20% 할인; 종료된 앱 사전판매 최대 25%",
+    "conditions": "7일 전 예약, 일부 장기숙박 브랜드 3~13박; 취소 조건 확인",
+    "registration": "회원 로그인",
+    "booking": "2026-11-11~2026-12-22",
+    "stay": "2026-11-18~2027-04-02",
+    "strategy": "카드 중복 미확인",
+    "checked": "2026-12-05",
+    "url": "https://www.hilton.com/en/offers/the-hilton-sale-honors-exclusive-2000001733/",
+    "announced": null,
+    "discovered": "2026-12-05",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "change": "최초 수집"
+      }
+    ]
+  },
+  {
+    "title": "중남미·카리브해·프렌치폴리네시아 힐튼 세일",
+    "start": null,
+    "end": "2026-12-22",
+    "benefit": "최대 30% 할인",
+    "conditions": "참여 호텔 및 상세 숙박기간 미확인",
+    "registration": "미확인",
+    "booking": "2026-12-22까지",
+    "stay": null,
+    "strategy": "카드 중복 미확인",
+    "checked": "2026-12-05",
+    "url": "https://www.hilton.com/en/p/hilton-sale/",
+    "announced": null,
+    "discovered": "2026-12-05",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "change": "최초 수집"
+      }
+    ]
+  },
+  {
+    "title": "Cyber Week 2,000P",
+    "start": "2026-11-24",
+    "end": "2026-12-01",
+    "benefit": "숙박당 2,000P",
+    "conditions": "예약 종료; 기존 적격 예약 유지; 등급 산정 제외",
+    "registration": "불필요",
+    "booking": "2026-11-24~2026-12-01",
+    "stay": "2026-11-25~2027-04-02",
+    "strategy": "More Points to Play와 최대 5,000P 중복 공식 안내; 카드 중복 미확인",
+    "checked": "2026-12-05",
+    "url": "https://www.hilton.com/en/offers/the-hilton-sale-honors-exclusive-2000001733/",
+    "announced": null,
+    "discovered": "2026-12-05",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "change": "최초 수집"
+      }
+    ]
+  },
+  {
+    "title": "롯데 힐튼 아너스 아멕스 첫해 숙박권 및 등급",
+    "start": "2026-09-01",
+    "end": "2026-12-31",
+    "benefit": "프리미엄 600만원 2매, 1200만원 다이아몬드; 일반 300만원 1매, 600만원 골드",
+    "conditions": "본인 AMEX 카드 정상 보유, 유효 Honors 계정, 숙박권은 참여기간 내 연회비 납부; 실적 제외 항목 존재; 가족카드 실적 합산",
+    "registration": "별도 응모 안내 없음",
+    "booking": null,
+    "stay": null,
+    "strategy": "두 혜택 실적 중복 공식 허용; 1200만원이면 프리미엄 두 조건 충족; 개인 적용 및 실적 마감일 확인",
+    "checked": "2026-12-05",
+    "url": "https://m.lottecard.co.kr/app/LPBNFDA_V300.lc?evnBultSeq=10849",
+    "announced": null,
+    "discovered": "2026-12-05",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "change": "최초 수집"
+      }
+    ]
+  },
+  {
+    "title": "힐튼 등급 매치",
+    "start": null,
+    "end": null,
+    "benefit": "90일 골드 체험, 6박 골드 유지, 12박 다이아몬드",
+    "conditions": "Base/Silver, 최초 1회, 경쟁사 등급 및 최근 24개월 숙박 증빙",
+    "registration": "공식 신청",
+    "booking": null,
+    "stay": "승인 후 90일",
+    "strategy": "기존 골드/다이아몬드 제외; 카드 등급과 중복 불필요",
+    "checked": "2026-12-05",
+    "url": "https://www.hilton.com/en-gb/help-center/hilton-honors-benefits/hilton-honors-status-match-benefit/",
+    "announced": null,
+    "discovered": "2026-12-05",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "change": "최초 수집"
+      }
+    ]
+  },
+  {
+    "title": "아멕스 Hotels.com 8% 할인",
+    "start": null,
+    "end": "2026-12-31",
+    "benefit": "8% 할인",
+    "conditions": "모든 아멕스 SELECTS, 온라인 전액 결제, 일부 호텔 제외, Hotels.com 리워드 미적립",
+    "registration": "AMEX8",
+    "booking": "2026-12-31까지",
+    "stay": "2027-06-30까지",
+    "strategy": "힐튼 직접예약 혜택 중복 기대 금지",
+    "checked": "2026-12-05",
+    "url": "https://www.americanexpress.com/ko-kr/network/benefits/selects/",
+    "announced": null,
+    "discovered": "2026-12-05",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "change": "최초 수집"
+      }
+    ]
+  },
+  {
+    "title": "아멕스 Expedia 8% 할인",
+    "start": null,
+    "end": "2026-12-31",
+    "benefit": "8% 할인",
+    "conditions": "모든 아멕스 SELECTS, 온라인 선결제, 일부 호텔 제외",
+    "registration": "AMEXKR8",
+    "booking": "2026-12-31까지",
+    "stay": "2027-06-30까지",
+    "strategy": "힐튼 직접예약 혜택 중복 기대 금지",
+    "checked": "2026-12-05",
+    "url": "https://www.americanexpress.com/ko-kr/network/benefits/selects/",
+    "announced": null,
+    "discovered": "2026-12-05",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "change": "최초 수집"
+      }
+    ]
+  }
+]
