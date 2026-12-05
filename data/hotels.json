@@ -23,7 +23,55 @@
     "indicativeJPY": 56850,
     "checked": "2026-12-04",
     "source": "https://www.hilton.com/en/locations/japan/hilton-hotels/",
-    "rateType": "공식 사이트 향후 30일 최저 표시가, 숙박일 미확인"
+    "rateType": "공식 사이트 향후 30일 최저 표시가, 숙박일 미확인",
+    "weekStart": "2027-01-11",
+    "weekEnd": "2027-01-17",
+    "daily": [
+      {
+        "date": "2027-01-11",
+        "cash": null,
+        "points": null,
+        "value": null
+      },
+      {
+        "date": "2027-01-12",
+        "cash": null,
+        "points": null,
+        "value": null
+      },
+      {
+        "date": "2027-01-13",
+        "cash": null,
+        "points": null,
+        "value": null
+      },
+      {
+        "date": "2027-01-14",
+        "cash": null,
+        "points": null,
+        "value": null
+      },
+      {
+        "date": "2027-01-15",
+        "cash": null,
+        "points": null,
+        "value": null
+      },
+      {
+        "date": "2027-01-16",
+        "cash": null,
+        "points": null,
+        "value": null
+      },
+      {
+        "date": "2027-01-17",
+        "cash": null,
+        "points": null,
+        "value": null
+      }
+    ],
+    "validSamples": 0,
+    "latestAttempt": "2026-12-05"
   },
   {
     "country": "일본",
