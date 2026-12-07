@@ -4,12 +4,12 @@
     "start": "2026-12-02",
     "end": "2026-12-31",
     "benefit": "최대 120% 추가, 0.004545 USD/P",
-    "conditions": "계정별 대상 및 한도 상이; 3,000P 이상 구매 조건 보도; 공식 로그인 가격 미검증",
+    "conditions": "계정별 대상 및 한도 상이; 3,000P 이상 구매 조건 보도; 공식 로그인 가격 미검증; 외부 보도 기준 미국 동부 2026-12-31 23:59 종료(한국 2027-01-01 13:59); 계정별 최대 기본 300,000P 구매 가능 여부 미확인.",
     "registration": "계정 로그인 확인",
     "booking": null,
     "stay": null,
     "strategy": "사용 예정 리워드 확보 후 구매; 카드 적립 및 실적 인정 미확인",
-    "checked": "2026-12-05",
+    "checked": "2026-12-07",
     "url": "https://onemileatatime.com/deals/buy-hilton-honors-points/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -17,6 +17,11 @@
       {
         "date": "2026-12-05",
         "change": "최초 수집"
+      },
+      {
+        "date": "2026-12-07",
+        "change": "외부 보도에서 종료 시각 및 구매 한도 보완",
+        "url": "https://onemileatatime.com/?p=255844%3Fomaat_guid%3D1796203734"
       }
     ]
   },
@@ -30,14 +35,18 @@
     "booking": null,
     "stay": "2026-10-15~2026-12-31",
     "strategy": "짧은 숙박에 유리; 연속 숙박은 분리 인정 기대 금지",
-    "checked": "2026-12-05",
-    "url": "https://stories.hilton.com/releases/where-hilton-is-opening-and-renovating-this-season-2026-q4",
+    "checked": "2026-12-07",
+    "url": "https://www.hilton.com/en/p/hilton-sale/",
     "announced": null,
     "discovered": "2026-12-05",
     "history": [
       {
         "date": "2026-12-05",
         "change": "최초 수집"
+      },
+      {
+        "date": "2026-12-07",
+        "change": "공식 세일 페이지에서 최대 3,000P 및 12월 31일 종료 재확인; 세부 조건 기존 유지"
       }
     ]
   },
@@ -51,7 +60,7 @@
     "booking": "2026-11-18~2027-01-12",
     "stay": "2026-11-25~2027-06-30",
     "strategy": "일본·한국·괌 사전판매 11/11~17, 숙박 11/18부터; 카드 추가 적립 미확인",
-    "checked": "2026-12-05",
+    "checked": "2026-12-07",
     "url": "https://www.hilton.com/en/offers/the-hilton-sale-apac-2000001736/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -72,7 +81,7 @@
     "booking": "2026-11-11~2027-01-26",
     "stay": "2026-11-20~2027-04-11",
     "strategy": "주말 현금가 비교; 카드 중복 미확인",
-    "checked": "2026-12-05",
+    "checked": "2026-12-07",
     "url": "https://www.hilton.com/en/offers/the-hilton-sale-emea-2000001738/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -93,7 +102,7 @@
     "booking": "2026-11-11~2026-12-22",
     "stay": "2026-11-18~2027-04-02",
     "strategy": "카드 중복 미확인",
-    "checked": "2026-12-05",
+    "checked": "2026-12-07",
     "url": "https://www.hilton.com/en/offers/the-hilton-sale-honors-exclusive-2000001733/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -114,7 +123,7 @@
     "booking": "2026-12-22까지",
     "stay": null,
     "strategy": "카드 중복 미확인",
-    "checked": "2026-12-05",
+    "checked": "2026-12-07",
     "url": "https://www.hilton.com/en/p/hilton-sale/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -135,7 +144,7 @@
     "booking": "2026-11-24~2026-12-01",
     "stay": "2026-11-25~2027-04-02",
     "strategy": "More Points to Play와 최대 5,000P 중복 공식 안내; 카드 중복 미확인",
-    "checked": "2026-12-05",
+    "checked": "2026-12-07",
     "url": "https://www.hilton.com/en/offers/the-hilton-sale-honors-exclusive-2000001733/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -156,7 +165,7 @@
     "booking": null,
     "stay": null,
     "strategy": "두 혜택 실적 중복 공식 허용; 1200만원이면 프리미엄 두 조건 충족; 개인 적용 및 실적 마감일 확인",
-    "checked": "2026-12-05",
+    "checked": "2026-12-07",
     "url": "https://m.lottecard.co.kr/app/LPBNFDA_V300.lc?evnBultSeq=10849",
     "announced": null,
     "discovered": "2026-12-05",
