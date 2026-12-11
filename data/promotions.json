@@ -9,7 +9,7 @@
     "booking": null,
     "stay": null,
     "strategy": "사용 예정 리워드 확보 후 구매; 카드 적립 및 실적 인정 미확인",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "url": "https://onemileatatime.com/deals/buy-hilton-honors-points/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -35,7 +35,7 @@
     "booking": null,
     "stay": "2026-10-15~2026-12-31",
     "strategy": "짧은 숙박에 유리; 연속 숙박은 분리 인정 기대 금지",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "url": "https://www.hilton.com/en/p/hilton-sale/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -65,7 +65,7 @@
     "booking": "2026-11-18~2027-01-12",
     "stay": "2026-11-25~2027-06-30",
     "strategy": "일본·한국·괌 사전판매 11/11~17, 숙박 11/18부터; 카드 추가 적립 미확인",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "url": "https://www.hilton.com/en/offers/the-hilton-sale-apac-2000001736/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -86,7 +86,7 @@
     "booking": "2026-11-11~2027-01-26",
     "stay": "2026-11-20~2027-04-11",
     "strategy": "주말 현금가 비교; 카드 중복 미확인",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "url": "https://www.hilton.com/en/offers/the-hilton-sale-emea-2000001738/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -107,7 +107,7 @@
     "booking": "2026-11-11~2026-12-22",
     "stay": "2026-11-18~2027-04-02",
     "strategy": "카드 중복 미확인",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "url": "https://www.hilton.com/en/offers/the-hilton-sale-honors-exclusive-2000001733/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -128,7 +128,7 @@
     "booking": "2026-11-11~2026-12-22",
     "stay": "2026-11-14~2027-10-31",
     "strategy": "카드 중복 미확인",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "url": "https://www.hilton.com/en/p/hilton-sale/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -175,7 +175,7 @@
     "booking": null,
     "stay": null,
     "strategy": "두 혜택 실적 중복 공식 허용; 1200만원이면 프리미엄 두 조건 충족; 개인 적용 및 실적 마감일 확인; 출시 2주년 한정 숙박권 행사와 중복 공식 허용(해당 행사 사전 응모자만)",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "url": "https://m.lottecard.co.kr/app/LPBNFDA_V300.lc?evnBultSeq=10849",
     "announced": null,
     "discovered": "2026-12-05",
@@ -206,7 +206,7 @@
     "booking": null,
     "stay": "승인 후 90일",
     "strategy": "기존 골드/다이아몬드 제외; 카드 등급과 중복 불필요",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "url": "https://www.hilton.com/en-gb/help-center/hilton-honors-benefits/hilton-honors-status-match-benefit/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -280,7 +280,7 @@
         "date": "2027-02-28"
       }
     ],
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "announced": null,
     "discovered": "2026-12-09",
     "history": [
@@ -300,9 +300,9 @@
     "registration": "두 프로그램 회원",
     "booking": "2026-11-11~2026-12-22",
     "stay": "2026-11-18~2027-04-02",
-    "strategy": "기존 예약·단체 제외, 일부 타 할인 중복 제한; 롯데카드 중복 및 개인 자격 미확인",
+    "strategy": "기존 예약·단체 제외, 일부 타 할인 중복 제한; 롯데카드 중복 및 개인 자격 미확인; 숙박 실적 2배 행사와 중복 공식 허용(각 조건 충족 시)",
     "url": "https://www.hilton.com/en/p/hilton-sale/",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "announced": null,
     "discovered": "2026-12-09",
     "history": [
@@ -310,6 +310,11 @@
         "date": "2026-12-09",
         "change": "기존 행사 공식 약관 신규 발견 및 아카이브 등록",
         "url": "https://www.hilton.com/en/p/hilton-sale/"
+      },
+      {
+        "date": "2026-12-11",
+        "change": "숙박 실적 2배 행사 중복 허용 확인",
+        "url": "https://www.hilton.com/en/p/hilton-for-business/doublenights2026/"
       }
     ]
   },
@@ -324,7 +329,7 @@
     "stay": "2026-11-18~2027-04-02",
     "strategy": "한국 롯데 힐튼 아멕스 제외; 적격 미국 회원의 Amex Offers 및 기타 Hilton 행사 중복 허용, 일부 할인 제외; 숙박 후 6~8주 지급; 개인 자격 미확인",
     "url": "https://www.hilton.com/en/p/hilton-sale/",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "announced": null,
     "discovered": "2026-12-10",
     "history": [
@@ -364,6 +369,116 @@
         "date": "2026-12-10",
         "change": "공식 약관 신규 발견 및 등록",
         "url": "https://www.lottecard.co.kr/app/LPBNFDA_V300.lc?evnBultSeq=11310&pageGubun=DA2"
+      }
+    ]
+  },
+  {
+    "start": "2026-11-02",
+    "end": "2026-12-31",
+    "registration": "별도 등록 불필요",
+    "booking": "2026-11-02~2026-12-31",
+    "stay": "2026-11-02~2026-12-31",
+    "announced": null,
+    "discovered": "2026-12-11",
+    "checked": "2026-12-11",
+    "title": "Hilton for Business 숙박 실적 2배",
+    "benefit": "등급 산정 숙박일 2배, 추가 최대 5박",
+    "conditions": "기업 프로그램 회원, 전용 요금으로 행사 기간 예약 및 적격 숙박; 체크아웃 전 가입; 기간 내 숙박일만 인정",
+    "strategy": "다른 Hilton for Business 행사와 공식 중복 가능; 롯데카드 적립 중복 및 개인 자격 미확인; 6~8주 지급; 미국 동부 12/31 23:59 종료",
+    "url": "https://www.hilton.com/en/p/hilton-for-business/doublenights2026/",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "change": "공식 페이지 신규 발견 및 등록",
+        "url": "https://www.hilton.com/en/p/hilton-for-business/doublenights2026/"
+      }
+    ]
+  },
+  {
+    "start": null,
+    "end": "2027-01-13",
+    "registration": "미국 카드 신청",
+    "booking": null,
+    "stay": null,
+    "announced": null,
+    "discovered": "2026-12-11",
+    "checked": "2026-12-11",
+    "title": "미국 힐튼 아멕스 일반 신규 발급 보너스",
+    "benefit": "70,000P + 숙박권 1매",
+    "conditions": "미국 발급 신규 카드, 가입 후 6개월 내 적격 결제 USD 2000; 개인별 승인 및 보너스 자격 세부 약관 미확인",
+    "strategy": "국내 롯데카드 대상 아님; 다른 신규 발급 행사 중복 미확인",
+    "url": "https://www.hilton.com/en/hilton-honors/credit-cards/",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "change": "공식 페이지 신규 발견 및 등록",
+        "url": "https://www.hilton.com/en/hilton-honors/credit-cards/"
+      }
+    ]
+  },
+  {
+    "start": null,
+    "end": "2027-01-13",
+    "registration": "미국 카드 신청",
+    "booking": null,
+    "stay": null,
+    "announced": null,
+    "discovered": "2026-12-11",
+    "checked": "2026-12-11",
+    "title": "미국 힐튼 아멕스 Surpass 신규 발급 보너스",
+    "benefit": "130,000P + 숙박권 1매",
+    "conditions": "미국 발급 신규 카드, 가입 후 6개월 내 적격 결제 USD 3000; 개인별 승인 및 보너스 자격 세부 약관 미확인",
+    "strategy": "국내 롯데카드 대상 아님; 다른 신규 발급 행사 중복 미확인",
+    "url": "https://www.hilton.com/en/hilton-honors/credit-cards/",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "change": "공식 페이지 신규 발견 및 등록",
+        "url": "https://www.hilton.com/en/hilton-honors/credit-cards/"
+      }
+    ]
+  },
+  {
+    "start": null,
+    "end": "2027-01-13",
+    "registration": "미국 카드 신청",
+    "booking": null,
+    "stay": null,
+    "announced": null,
+    "discovered": "2026-12-11",
+    "checked": "2026-12-11",
+    "title": "미국 힐튼 아멕스 Aspire 신규 발급 보너스",
+    "benefit": "200,000P",
+    "conditions": "미국 발급 신규 카드, 가입 후 6개월 내 적격 결제 USD 6000; 개인별 승인 및 보너스 자격 세부 약관 미확인",
+    "strategy": "국내 롯데카드 대상 아님; 다른 신규 발급 행사 중복 미확인",
+    "url": "https://www.hilton.com/en/hilton-honors/credit-cards/",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "change": "공식 페이지 신규 발견 및 등록",
+        "url": "https://www.hilton.com/en/hilton-honors/credit-cards/"
+      }
+    ]
+  },
+  {
+    "start": null,
+    "end": "2027-01-13",
+    "registration": "미국 카드 신청",
+    "booking": null,
+    "stay": null,
+    "announced": null,
+    "discovered": "2026-12-11",
+    "checked": "2026-12-11",
+    "title": "미국 힐튼 아멕스 Business 신규 발급 보너스",
+    "benefit": "150,000P + 숙박권 1매",
+    "conditions": "미국 발급 신규 카드, 가입 후 6개월 내 적격 결제 USD 8000; 개인별 승인 및 보너스 자격 세부 약관 미확인",
+    "strategy": "국내 롯데카드 대상 아님; 다른 신규 발급 행사 중복 미확인",
+    "url": "https://www.hilton.com/en/hilton-honors/credit-cards/",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "change": "공식 페이지 신규 발견 및 등록",
+        "url": "https://www.hilton.com/en/hilton-honors/credit-cards/"
       }
     ]
   }
