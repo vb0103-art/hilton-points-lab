@@ -9,7 +9,7 @@
     "booking": null,
     "stay": null,
     "strategy": "사용 예정 리워드 확보 후 구매; 카드 적립 및 실적 인정 미확인",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "url": "https://onemileatatime.com/deals/buy-hilton-honors-points/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -40,7 +40,7 @@
     "booking": null,
     "stay": "2026-10-15~2026-12-31",
     "strategy": "짧은 숙박에 유리; 연속 숙박은 분리 인정 기대 금지",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "url": "https://www.hilton.com/en/p/hilton-sale/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -70,7 +70,7 @@
     "booking": "2026-11-18~2027-01-12",
     "stay": "2026-11-25~2027-06-30",
     "strategy": "일본·한국·괌 사전판매 11/11~17, 숙박 11/18부터; 카드 추가 적립 미확인",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "url": "https://www.hilton.com/en/offers/the-hilton-sale-apac-2000001736/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -112,7 +112,7 @@
     "booking": "2026-11-11~2026-12-22",
     "stay": "2026-11-18~2027-04-02",
     "strategy": "카드 중복 미확인",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "url": "https://www.hilton.com/en/offers/the-hilton-sale-honors-exclusive-2000001733/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -190,7 +190,7 @@
     "booking": null,
     "stay": null,
     "strategy": "두 혜택 실적 중복 공식 허용; 1200만원이면 프리미엄 두 조건 충족; 개인 적용 및 실적 마감일 확인; 출시 2주년 한정 숙박권 행사와 중복 공식 허용(해당 행사 사전 응모자만)",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "url": "https://m.lottecard.co.kr/app/LPBNFDA_V300.lc?evnBultSeq=10849",
     "announced": null,
     "discovered": "2026-12-05",
@@ -295,7 +295,7 @@
         "date": "2027-02-28"
       }
     ],
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "announced": null,
     "discovered": "2026-12-09",
     "history": [
@@ -503,23 +503,45 @@
     ]
   },
   {
-    "title": "롯데 힐튼 아너스 아멕스 12월 무료숙박권 혜택 (상세 미확인)",
+    "title": "롯데 힐튼 아너스 아멕스 12월 무료숙박권 혜택",
     "start": "2026-12-01",
     "end": "2026-12-31",
-    "benefit": "무료숙박권 혜택 (매수 및 사용 범위 미확인)",
-    "conditions": "롯데카드 공식 통합검색에 진행 중으로 표시; 상세 약관 및 대상 카드별 조건 미확인",
-    "registration": null,
+    "benefit": "힐튼·더블트리 한정 주중·주말 숙박권 1매; 프리미엄 600만원, 일반 300만원",
+    "conditions": "2026-06-01~11-30 롯데 개인 신용카드 결제 및 잔여 할부 이력 없음; 대상카드 프로모션 수혜 이력 없음; 온라인 적격 경로, 본인 AMEX 정상 보유 및 연회비 납부, 유효 Honors 계정; 가족카드 제외; 실적 제외 및 매입 조건 적용. 개인 자격 미확인.",
+    "registration": "2026-12-01~2026-12-31 응모 필수",
     "booking": null,
     "stay": null,
-    "strategy": "기존 회원 대상 여부, 실적, 중복 적용 모두 미확인; 상세 약관 확인 전 추가 결제 판단 보류",
-    "checked": "2026-12-14",
-    "url": "https://www.lottecard.co.kr/app/LPSCHBA_P200.lc?prevSearchText=%ED%9E%90%ED%8A%BC&searchType=event",
+    "strategy": "2027-02-28까지 실적, 2027-03-31까지 지급, 발행 후 12개월 유효. 첫해 주말 숙박권·등급 행사와 공식 중복 허용; 기타 이용 프로모션·연회비 캐시백·친구추천 중복 제한. 최근 롯데카드 사용자는 대상 제외.",
+    "checked": "2026-12-16",
+    "url": "https://www.lottecard.co.kr/app/LPBNFDA_V300.lc?evnBultSeq=11406",
     "announced": null,
     "discovered": "2026-12-13",
     "history": [
       {
         "date": "2026-12-13",
         "change": "공식 검색 목록에서 신규 발견; 상세 약관 미확인 상태로 등록"
+      },
+      {
+        "date": "2026-12-16",
+        "change": "공식 상세 약관 확보; 기존 미확인 기록 대체, 대상·중복·실적·지급일 확정",
+        "previous": {
+          "title": "롯데 힐튼 아너스 아멕스 12월 무료숙박권 혜택 (상세 미확인)",
+          "benefit": "무료숙박권 혜택 (매수 및 사용 범위 미확인)",
+          "conditions": "롯데카드 공식 통합검색에 진행 중으로 표시; 상세 약관 및 대상 카드별 조건 미확인",
+          "strategy": "기존 회원 대상 여부, 실적, 중복 적용 모두 미확인; 상세 약관 확인 전 추가 결제 판단 보류",
+          "url": "https://www.lottecard.co.kr/app/LPSCHBA_P200.lc?prevSearchText=%ED%9E%90%ED%8A%BC&searchType=event"
+        },
+        "url": "https://www.lottecard.co.kr/app/LPBNFDA_V300.lc?evnBultSeq=11406"
+      }
+    ],
+    "deadlines": [
+      {
+        "type": "이용실적",
+        "date": "2027-02-28"
+      },
+      {
+        "type": "지급 예정",
+        "date": "2027-03-31"
       }
     ]
   },
@@ -552,6 +574,27 @@
         "date": "2026-12-14",
         "change": "종료된 1주년 공식 행사 신규 발견; 추가 숙박권과 첫해 기본 혜택 구분",
         "url": "https://www.lottecard.co.kr/app/LPBNFDA_V300.lc?evnBultSeq=8378&pageGubun=DA2"
+      }
+    ]
+  },
+  {
+    "title": "힐튼 신규 회원 웰컴 보너스 최대 3,000P",
+    "start": null,
+    "end": null,
+    "benefit": "첫 숙박 500P, 두 번째 1,000P, 세 번째 1,500P",
+    "conditions": "신규 Honors 회원 대상; 공식 페이지에 종료일 및 상세 적격 숙박 조건 미공개; 개인 대상 여부 미확인",
+    "registration": "공식 웰컴 페이지 가입 경로",
+    "booking": null,
+    "stay": null,
+    "strategy": "기존 회원 대상 아님; 카드 및 다른 행사 중복 미확인",
+    "checked": "2026-12-16",
+    "url": "https://www.hilton.com/en/p/welcome-bonus/",
+    "announced": null,
+    "discovered": "2026-12-16",
+    "history": [
+      {
+        "date": "2026-12-16",
+        "change": "공식 웰컴 페이지 신규 수집; 종료일 외부 보도와 달리 공식 미확인으로 null"
       }
     ]
   }
