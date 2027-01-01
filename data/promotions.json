@@ -9,7 +9,7 @@
     "booking": null,
     "stay": null,
     "strategy": "사용 예정 리워드 확보 후 구매; 카드 적립 및 실적 인정 미확인",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "url": "https://onemileatatime.com/deals/buy-hilton-honors-points/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -56,7 +56,7 @@
     "booking": null,
     "stay": "2026-10-15~2026-12-31",
     "strategy": "짧은 숙박에 유리; 연속 숙박은 분리 인정 기대 금지",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "url": "https://www.hilton.com/en/p/hilton-sale/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -86,7 +86,7 @@
     "booking": "2026-11-18~2027-01-12",
     "stay": "2026-11-25~2027-06-30",
     "strategy": "일본·한국·괌 사전판매 11/11~17, 숙박 11/18부터; 카드 추가 적립 미확인",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "url": "https://www.hilton.com/en/offers/the-hilton-sale-apac-2000001736/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -115,7 +115,7 @@
     "booking": "2026-11-11~2027-01-26",
     "stay": "2026-11-20~2027-04-11",
     "strategy": "주말 현금가 비교; 카드 중복 미확인",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "url": "https://www.hilton.com/en/offers/the-hilton-sale-emea-2000001738/",
     "announced": null,
     "discovered": "2026-12-05",
@@ -372,7 +372,7 @@
         "date": "2027-02-28"
       }
     ],
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "announced": null,
     "discovered": "2026-12-09",
     "history": [
@@ -499,7 +499,7 @@
     "stay": null,
     "announced": null,
     "discovered": "2026-12-11",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "title": "미국 힐튼 아멕스 일반 신규 발급 보너스",
     "benefit": "70,000P + 숙박권 1매",
     "conditions": "미국 발급 신규 카드, 가입 후 6개월 내 적격 결제 USD 2000; 개인별 승인 및 보너스 자격 세부 약관 미확인",
@@ -693,7 +693,7 @@
     "booking": "기존 적격 예약 포함(외부 보도)",
     "stay": "2027-01-15~2027-04-15 체크아웃 기준",
     "strategy": "기존 여행에 등록 활용; 롯데카드 적립 및 무료숙박권 중복 미확인; 불필요한 추가 숙박 지양",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "url": "https://www.hilton.com/en/offers/promotions/more-stays-more-points/",
     "announced": null,
     "discovered": "2026-12-18",
@@ -758,7 +758,7 @@
     "booking": "2026-09-02~2026-10-07",
     "stay": "2026-09-02~2027-03-31",
     "strategy": "신규 예약 종료; 기존 적격 예약만; 힐튼 직접예약 혜택 및 다른 쿠폰 중복 미확인",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "url": "https://www.americanexpress.com/ko-kr/network/benefits/offers/offer05.html/",
     "announced": null,
     "discovered": "2026-12-24",
@@ -793,6 +793,28 @@
       {
         "date": "2026-12-31",
         "change": "공식 제휴 항공사 약관에서 과거 행사 신규 발견"
+      }
+    ]
+  },
+  {
+    "title": "롯데 힐튼 아너스 아멕스 첫해 숙박권 및 등급 (2027년 상반기)",
+    "start": "2027-01-01",
+    "end": "2027-06-30",
+    "benefit": "프리미엄 600만원 주말 숙박권 2매, 1200만원 다이아몬드; 일반 300만원 1매, 600만원 골드",
+    "conditions": "1차년도 본인 AMEX 정상 보유, 유효 Honors 계정, 숙박권은 참여기간 내 연회비 납부, 본인 1회; 가족카드 실적 합산; 제외 실적 및 매입 조건 적용; 조건 충족 후 최대 12주 지급; 발급 월부터 12개월 내 해지·탈회 시 숙박권 1매당 50만원 청구. 개인 적용 여부 미확인.",
+    "registration": "별도 응모 명시 없음",
+    "booking": null,
+    "stay": null,
+    "strategy": "숙박권과 등급 실적 중복 공식 허용; 다른 행사 중복 미확인; 2차년도 완화 아님. 기존 기본 숙박권 실적 프리미엄 2400만원, 일반 1200만원 안내.",
+    "checked": "2027-01-01",
+    "url": "https://m.lottecard.co.kr/app/LPBNFDA_V300.lc?LCFrom=card&evnBultSeq=10849",
+    "announced": null,
+    "discovered": "2027-01-01",
+    "history": [
+      {
+        "date": "2027-01-01",
+        "change": "공식 페이지에서 2027년 상반기 연장 확인; 2026년 행사 별도 보존",
+        "url": "https://m.lottecard.co.kr/app/LPBNFDA_V300.lc?LCFrom=card&evnBultSeq=10849"
       }
     ]
   }
